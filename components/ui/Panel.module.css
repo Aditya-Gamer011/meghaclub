@@ -4,9 +4,9 @@
   gap: var(--s4);
   padding: var(--s5);
   background: var(--surface);
-  border: 2px solid var(--edge);
+  border: none;
   border-radius: var(--wobble);
-  box-shadow: 5px 5px 0 var(--glow);
+  box-shadow: 0 2px 10px rgba(43, 45, 82, 0.08);
 }
 
 .label {
