@@ -3,8 +3,8 @@ import { projects, users } from "@/lib/db/schema";
 
 const MAKER = {
   sub: "ident!seed0001",
-  email: "hridhaan@hackclub.com",
-  name: "Hridhaan S",
+  email: "maker@example.com",
+  name: "Sample Maker",
   slackId: "U0SEED001",
 };
 
@@ -20,7 +20,7 @@ async function seed() {
         userSub: MAKER.sub,
         title: "night mode portfolio",
         description: "A portfolio that only looks right after dark.",
-        repoUrl: "https://github.com/hridhaan/night-mode-portfolio",
+        repoUrl: "https://github.com/example/portfolio",
         demoUrl: "https://example.com/portfolio",
         thumbnailUrl: "https://example.com/thumb-portfolio.png",
         hackatimeProjects: ["night-mode-portfolio"],
@@ -34,7 +34,7 @@ async function seed() {
         userSub: MAKER.sub,
         title: "tide, a tiny tidal clock",
         description: "A tiny desk clock that shows the local tide.",
-        repoUrl: "https://github.com/hridhaan/tide",
+        repoUrl: "https://github.com/example/tide",
         demoUrl: "https://example.com/tide",
         thumbnailUrl: "https://example.com/thumb-tide.png",
         hackatimeProjects: ["tide", "tide-firmware"],

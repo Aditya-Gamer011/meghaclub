@@ -131,7 +131,7 @@ const CATALOGUE = [
   },
   {
     name: "$100 telescope grant",
-    description: "@hridhaan's actual telescope in the pic :D",
+    description: "a real telescope",
     cost: 100,
     imageUrl:
       "https://media.licdn.com/dms/image/v2/D4D22AQFtGTkok3Eniw/feedshare-shrink_800/feedshare-shrink_800/0/1701798439889?e=1787788800&v=beta&t=2lMisyqKuoQLh-8q9orDyJJVBltM6Vkp_y_ODux5I2E",

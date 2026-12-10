@@ -50,7 +50,7 @@ export default async function HomePage() {
         </div>
         <Image src="/assets/cone.svg" alt="" width={96} height={96} className={styles.cone} unoptimized priority />
         <h1 className={styles.wordmark}>meghaclub</h1>
-        <p className={styles.credit}>a Hack Club YSWS · Bangalore · 23 December</p>
+        <p className={styles.credit}>a Hack Club YSWS · Bangalore · 23 December<br />organised by Agm, Ayush, Brahmtej &amp; Aoishik</p>
         <p className={styles.lead}>Build something you&apos;re proud of, track it on Hackatime, and every approved hour earns you <strong>${BEANS_PER_HOUR}</strong> toward your trip to Bangalore.</p>
         <p className={styles.lead}>Then come hang out with Meghana and Mihi and get ice cream. It&apos;s on them.</p>
         <SubmissionCountdown deadline={config.submissionDeadline?.toISOString() ?? null} submissionsOpen={submissionsOpen} />

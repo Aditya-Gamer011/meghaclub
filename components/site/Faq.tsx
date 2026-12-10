@@ -13,6 +13,11 @@ const FAQ: Entry[] = [
       "Meghaclub is a Hack Club YSWS (You Ship We Ship) with a real-life ending. Build a project, track your time with Hackatime, and every approved hour earns $5 toward your travel to Bangalore. On 23 December we all meet up with Meghana and Mihi and get ice cream.",
   },
   {
+    question: "who's running this?",
+    answer:
+      "Meghaclub is organised by Agm, Ayush, Brahmtej and Aoishik. Meghana and Mihi are the guests of honour (and the ones buying the ice cream).",
+  },
+  {
     question: "who can participate?",
     answer:
       "Anyone aged 13–18 inclusive. Beginners are very welcome. You just need to be able to get to Bangalore on 23 December to use your stipend at the meetup.",

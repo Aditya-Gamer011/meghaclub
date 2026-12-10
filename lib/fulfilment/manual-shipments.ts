@@ -89,7 +89,7 @@ function escapeSlack(value: string) {
 
 // Slack only pings people written as <@MEMBER_ID>. Set these to real member IDs to get pings;
 // without them the names are written as plain text.
-//   MANUAL_SHIPMENT_SENT_BY_SLACK_IDS  comma-separated, e.g. "U0AAA,U0BBB" (hridhaan, agm)
+//   MANUAL_SHIPMENT_SENT_BY_SLACK_IDS  comma-separated, e.g. "U0AAA,U0BBB" (agm, ayush)
 //   MANUAL_SHIPMENT_PACKED_BY_SLACK_ID e.g. "U0BBB" (agm)
 function mentions(envValue: string | undefined, fallback: string[]) {
   const ids = (envValue ?? "").split(",").map((v) => v.trim().toUpperCase()).filter((v) => /^[UW][A-Z0-9]{2,}$/.test(v));
@@ -101,7 +101,7 @@ const isDomestic = (country: string) => /^\s*(india|in|bharat)\s*$/i.test(countr
 
 export function dispatchMessage(shipment: Pick<ManualShipment, "recipientName" | "itemName" | "courier" | "tracking" | "country">) {
   const item = displayItemName(shipment.itemName);
-  const sentBy = mentions(process.env.MANUAL_SHIPMENT_SENT_BY_SLACK_IDS, ["@hridhaan", "@agm"]);
+  const sentBy = mentions(process.env.MANUAL_SHIPMENT_SENT_BY_SLACK_IDS, ["@agm"]);
   const packedBy = mentions(process.env.MANUAL_SHIPMENT_PACKED_BY_SLACK_ID, ["@agm"]);
   const lines = [
     "📦 *Your Meghaclub shipment has been dispatched!*",

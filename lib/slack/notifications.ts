@@ -204,10 +204,8 @@ function organizerSlackIds(): string[] {
 
 export async function notifyNewProjectSubmission(projectId: string): Promise<void> {
   // New-project alerts go to the full Meghaclub second-pass review team by DM.
-  const recipients = [
-    "U0A1984JZBM", // Hridhaan
-    "U089A0UH848", // Aastha Khanal
-  ];
+  // Meghaclub organisers (Agm, Ayush, Brahmtej, Aoishik) come from ORGANIZER_SLACK_IDS.
+  const recipients = organizerSlackIds();
 
   try {
     const [row] = await getDb()
@@ -287,10 +285,7 @@ export async function notifyNewProjectSubmission(projectId: string): Promise<voi
   }
 }
 
-const SECOND_PASS_REVIEWERS = [
-  "U0A1984JZBM", // Hridhaan
-  "U089A0UH848", // Aastha Khanal
-];
+const SECOND_PASS_REVIEWERS = organizerSlackIds();
 
 export async function notifyAriSecondPass(projectId: string): Promise<void> {
   try {
