@@ -261,7 +261,7 @@ export default async function DashboardPage() {
   const waiting = mine.filter(isOpen);
 
   return (
-    <AppShell title="home" action={<ButtonLink href="/dash/new">send in a project</ButtonLink>}>
+    <AppShell title="home" action={<ButtonLink href="/dash/new">create project</ButtonLink>}>
       <div className={styles.cards}>
         <StatCard
           accent

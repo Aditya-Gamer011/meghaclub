@@ -37,7 +37,7 @@
 }
 
 /* Meghaclub: rotate ice-cream flavours across stat cards. */
-.card { --flavour: var(--strawberry); border-top: 6px solid var(--flavour); box-shadow: 5px 5px 0 var(--flavour); }
+.card, .accent { --flavour: var(--strawberry); border: none; border-top: 6px solid var(--flavour); box-shadow: 5px 5px 0 var(--flavour); }
 .card:nth-child(3n + 2) { --flavour: var(--pistachio); }
 .card:nth-child(3n) { --flavour: var(--mango); }
 .card:nth-child(3n + 2) .value { color: var(--orchid); }

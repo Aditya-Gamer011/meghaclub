@@ -10,7 +10,7 @@ import { getYswsConfig, submissionsAreOpen } from "@/lib/yswsConfig";
 
 import { SubmitForm } from "./SubmitForm";
 
-export const metadata: Metadata = { title: "send in a project" };
+export const metadata: Metadata = { title: "create project" };
 export const dynamic = "force-dynamic";
 
 export default async function NewProjectPage() {
@@ -22,7 +22,7 @@ export default async function NewProjectPage() {
   const projects = open ? await getPickerProjects(user) : [];
 
   return (
-    <AppShell title="send in a project">
+    <AppShell title="create project">
       {!open ? (
         <Banner tone="warn" title="submissions are closed">
           The meghaclub YSWS is no longer accepting new projects right now.

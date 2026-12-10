@@ -85,7 +85,7 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
                 You need ${short} more. Ship something else and come back.
               </Banner>
               <ButtonLink href="/dash/new" variant="quiet">
-                send in a project
+                create project
               </ButtonLink>
             </>
           )}

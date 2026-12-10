@@ -30,7 +30,7 @@ const FILTERS: { key: string; label: string; matches: (status: ProjectStatus) =>
 ];
 
 const NOTHING: Record<string, string> = {
-  all: "Nothing yet. Send in your first project.",
+  all: "Nothing yet. Create your first project.",
   open: "Nothing is with the reviewers right now.",
   approved: "Nothing approved yet.",
   changes: "Nothing needs changing. Good sign.",
@@ -59,7 +59,7 @@ export default async function ProjectsPage({
   return (
     <AppShell
       title="your projects"
-      action={<ButtonLink href="/dash/new">send in a project</ButtonLink>}
+      action={<ButtonLink href="/dash/new">create project</ButtonLink>}
     >
       <nav className={styles.filters} aria-label="filter projects">
         {FILTERS.map((option) => (
