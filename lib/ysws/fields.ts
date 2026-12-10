@@ -74,7 +74,7 @@ function generatedJustification(row: PendingRow): string {
         : null,
     ]),
     section("ADDITIONAL JUSTIFICATION", [
-      `Reviewed in 3AM and approved for ${grantHours(row)}h${reviewed}.`,
+      `Reviewed in Meghaclub and approved for ${grantHours(row)}h${reviewed}.`,
       row.repoUrl ? `Commit history: ${commitsUrl(row.repoUrl)}` : null,
     ]),
   ]

@@ -45,7 +45,7 @@
   height: 110px;
   font-size: 26px;
   border-radius: var(--wobble-sm);
-  background: linear-gradient(135deg, var(--raised), #241f30);
+  background: linear-gradient(135deg, var(--raised), #fde3ec);
 }
 
 .name {

@@ -41,17 +41,17 @@ export default async function LoginPage({
       <div className={styles.center}>
         <div className={styles.card}>
           <Image
-            src="/assets/owl.png"
+            src="/assets/cone.svg"
             alt=""
             width={60}
             height={60}
             className="pixel"
             unoptimized
           />
-          <h1 className={styles.title}>let us in, night owl</h1>
+          <h1 className={styles.title}>hop on, cloud-chaser</h1>
           <p className={styles.body}>
             You sign in with your Hack Club account. It is how we know your hours are yours, and
-            where to send your beans.
+            where to send your travel stipend.
           </p>
           {error ? (
             <div className={styles.full}>

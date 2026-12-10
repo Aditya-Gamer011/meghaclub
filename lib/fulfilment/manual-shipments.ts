@@ -104,7 +104,7 @@ export function dispatchMessage(shipment: Pick<ManualShipment, "recipientName" |
   const sentBy = mentions(process.env.MANUAL_SHIPMENT_SENT_BY_SLACK_IDS, ["@hridhaan", "@agm"]);
   const packedBy = mentions(process.env.MANUAL_SHIPMENT_PACKED_BY_SLACK_ID, ["@agm"]);
   const lines = [
-    "📦 *Your 3AM shipment has been dispatched!*",
+    "📦 *Your Meghaclub shipment has been dispatched!*",
     `Hey ${escapeSlack(shipment.recipientName.split(" ")[0] || "there")}, your *${escapeSlack(item)}* ${/s$/i.test(item.trim()) ? "are on their way" : "is on its way"}.`,
     "",
     `Packed by ${packedBy}. Sent to you by ${sentBy}.`,
@@ -114,10 +114,10 @@ export function dispatchMessage(shipment: Pick<ManualShipment, "recipientName" |
   if (!isDomestic(shipment.country)) {
     lines.push(
       "",
-      "*A note on customs:* this package is declared as a gift. Hack Club and the 3AM team are not responsible for customs duties or import charges. If customs in your country asks for a fee, paying it is the recipient's responsibility.",
+      "*A note on customs:* this package is declared as a gift. Hack Club and the Meghaclub team are not responsible for customs duties or import charges. If customs in your country asks for a fee, paying it is the recipient's responsibility.",
     );
   }
-  lines.push("", "If you have questions, DM the 3AM team in Hack Club Slack.");
+  lines.push("", "If you have questions, DM the Meghaclub team in Hack Club Slack.");
   return lines.join("\n");
 }
 

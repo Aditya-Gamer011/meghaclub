@@ -60,7 +60,7 @@
 .choice[aria-pressed="true"] {
   border-color: var(--lamp);
   color: var(--lamp);
-  background: rgba(247, 233, 168, 0.08);
+  background: rgba(232, 97, 140, 0.1);
 }
 
 @media (max-width: 860px) {

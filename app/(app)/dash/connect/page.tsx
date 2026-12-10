@@ -27,7 +27,7 @@ const STATUS: Record<string, { tone: "ok" | "warn" | "bad"; text: string }> = {
   denied: { tone: "warn", text: "You said no on Hackatime's screen, so nothing was connected." },
   failed: {
     tone: "bad",
-    text: "That did not work. Try again, and tell us in #3am if it keeps failing.",
+    text: "That did not work. Try again, and tell us in #meghaclub if it keeps failing.",
   },
 };
 
@@ -52,7 +52,7 @@ export default async function ConnectPage({
       aside={
         <>
           <Image
-            src="/assets/owl.png"
+            src="/assets/cone.svg"
             alt=""
             width={44}
             height={44}

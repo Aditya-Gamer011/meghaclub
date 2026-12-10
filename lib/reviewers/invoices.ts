@@ -15,7 +15,7 @@ function invoiceRecipient(): string | null {
 
 function link(path: string): string {
   const base = process.env.APP_URL?.trim().replace(/\/$/, "");
-  return base ? `\n<${base}${path}|open in 3am>` : "";
+  return base ? `\n<${base}${path}|open in meghaclub>` : "";
 }
 
 function clean(value: string): string {
@@ -165,12 +165,12 @@ export async function tellReviewer(
 }
 
 export function paidMessage(amount: number): string {
-  return `💸 *You've been paid ${usd(amount)}* for your 3am reviews. Your balance is back to $0.00 — thanks for reviewing!${link("/dash/payout")}`;
+  return `💸 *You've been paid ${usd(amount)}* for your meghaclub reviews. Your balance is back to $0.00 — thanks for reviewing!${link("/dash/payout")}`;
 }
 
 export function declinedMessage(amount: number, reason: string | null): string {
   return (
-    `🧾 Your 3am invoice for ${usd(amount)} was declined.` +
+    `🧾 Your meghaclub invoice for ${usd(amount)} was declined.` +
     (reason ? `\n*Why:* ${clean(reason)}` : "") +
     `\nYour balance is unchanged; you can invoice again.${link("/dash/payout")}`
   );

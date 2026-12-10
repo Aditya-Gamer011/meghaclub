@@ -6,7 +6,6 @@ import { SiteNav } from "@/components/site/SiteNav";
 import styles from "./Notice.module.css";
 
 export function Notice({
-  owl = "owl1",
   title,
   children,
   actions,
@@ -24,7 +23,7 @@ export function Notice({
       <div className={styles.center}>
         <div className={styles.card}>
           <Image
-            src={`/assets/${owl}.png`}
+            src="/assets/cone.svg"
             alt=""
             width={60}
             height={60}

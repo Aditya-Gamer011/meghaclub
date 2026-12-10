@@ -124,15 +124,15 @@ export function Rows({ rows }: { rows: ApprovedRow[] }) {
     const settings = `${window.location.origin}/dash/settings`;
     if (row.lastNameFlag) {
       return [
-        `Hey ${hi}! 👋 Quick one before we send your 3AM project *${row.title}* off for your grant.`,
+        `Hey ${hi}! 👋 Quick one before we send your Meghaclub project *${row.title}* off for your grant.`,
         "",
         `The last name on your account is "${row.lastName ?? ""}", and Hack Club needs your real, legal last name (initials, a dot or placeholders can't be accepted, sorry!).`,
-        `Could you update it here: <${settings}|3AM settings>?`,
+        `Could you update it here: <${settings}|Meghaclub settings>?`,
         "",
         "If you genuinely don't have a last name, just reply here and confirm that, and we'll note it on your submission.",
       ].join("\\n");
     }
-    return `Hey ${hi}! 👋 Quick one about your 3AM project *${row.title}*: `;
+    return `Hey ${hi}! 👋 Quick one about your Meghaclub project *${row.title}*: `;
   }
 
   function compose(row: ApprovedRow) {
@@ -312,7 +312,7 @@ export function Rows({ rows }: { rows: ApprovedRow[] }) {
 
             {composing === row.projectId ? (
               <div className={styles.details}>
-                <Field id={`${row.projectId}-dm`} label={`DM ${row.maker} on Slack`} help="Sent from the 3AM bot. Slack formatting works.">
+                <Field id={`${row.projectId}-dm`} label={`DM ${row.maker} on Slack`} help="Sent from the Meghaclub bot. Slack formatting works.">
                   <Textarea rows={6} value={dm[row.projectId] ?? ""} onChange={(event) => setDm({ ...dm, [row.projectId]: event.target.value })} />
                 </Field>
                 <div className={styles.line}>

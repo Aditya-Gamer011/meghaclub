@@ -97,6 +97,6 @@ export async function POST(request: Request) {
 
   return NextResponse.json({
     response_type: "ephemeral",
-    text: "Thanks! Your acknowledgement has been sent to the 3AM team. They will verify your details before sending the project to HQ.",
+    text: "Thanks! Your acknowledgement has been sent to the Meghaclub team. They will verify your details before sending the project to HQ.",
   });
 }

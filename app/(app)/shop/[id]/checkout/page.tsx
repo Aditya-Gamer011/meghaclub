@@ -48,15 +48,15 @@ export default async function CheckoutPage({ params }: { params: Promise<{ id: s
           <div className={styles.sums}>
             <div className={styles.line}>
               <span>{item.name}</span>
-              <span>{item.cost} beans</span>
+              <span>${item.cost}</span>
             </div>
             <div className={styles.line}>
               <span>balance now</span>
-              <span>{balance} beans</span>
+              <span>${balance}</span>
             </div>
             <div className={[styles.line, styles.after].join(" ")}>
               <span>balance after</span>
-              <span>{balance - item.cost} beans</span>
+              <span>${balance - item.cost}</span>
             </div>
           </div>
           <p className={styles.note}>Grants usually take two to three weeks to arrive.</p>

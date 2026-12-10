@@ -36,14 +36,14 @@ export async function AppShell({
         <aside className={styles.side}>
           <Link href="/dash" className={styles.brand}>
             <Image
-              src="/assets/owl.png"
+              src="/assets/cone.svg"
               alt=""
               width={26}
               height={26}
               className="pixel"
               unoptimized
             />
-            <span className={styles.wordmark}>3am</span>
+            <span className={styles.wordmark}>meghaclub</span>
           </Link>
           <NavLinks variant="side" items={nav} />
           {aside ? <div className={styles.sideFoot}>{aside}</div> : null}

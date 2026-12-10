@@ -47,7 +47,7 @@ async function createCertificatePdf(input: {
     .replace(/[^\x20-\x7E]/g, " ")
     .replace(/\s+/g, " ")
     .trim()
-    .slice(0, 100) || "3AM Maker";
+    .slice(0, 100) || "Meghaclub Maker";
   const maxNameWidth = 500;
   let nameSize = 25;
   while (nameSize > 14 && nameFont.widthOfTextAtSize(cleanedName, nameSize) > maxNameWidth) {
@@ -136,8 +136,8 @@ export async function GET(_request: Request, { params }: { params: Promise<{ id:
     return NextResponse.json({ error: "app_url_not_configured" }, { status: 503 });
   }
 
-  const recipient = row.order.fullName?.trim() || row.user.name || "3AM Maker";
-  const certificateId = "3AM-" + row.order.id.slice(0, 8).toUpperCase();
+  const recipient = row.order.fullName?.trim() || row.user.name || "Meghaclub Maker";
+  const certificateId = "MEGHA-" + row.order.id.slice(0, 8).toUpperCase();
 
   try {
     const pdfBytes = await createCertificatePdf({

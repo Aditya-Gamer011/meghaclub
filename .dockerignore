@@ -12,3 +12,5 @@ Dockerfile
 .dockerignore
 docker-compose.yml
 *.tsbuildinfo
+data
+compose.homelab.yaml

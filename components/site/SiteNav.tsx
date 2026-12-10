@@ -12,7 +12,7 @@ export function SiteNav() {
       <nav className={styles.nav}>
         <Link href="/" className={styles.brand}>
           <Image
-            src="/assets/owl.png"
+            src="/assets/cone.svg"
             alt=""
             width={30}
             height={30}
@@ -20,7 +20,7 @@ export function SiteNav() {
             unoptimized
             priority
           />
-          <span className={styles.wordmark}>3am</span>
+          <span className={styles.wordmark}>meghaclub</span>
         </Link>
         <span className={styles.links}>
           {SITE_NAV.map((item) => (

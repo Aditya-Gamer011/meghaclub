@@ -200,7 +200,7 @@ export function Queue({ rows }: { rows: QueueRow[] }) {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.download = "3am-hcb-card-grants.csv";
+    link.download = "meghaclub-hcb-card-grants.csv";
     document.body.appendChild(link);
     link.click();
     link.remove();

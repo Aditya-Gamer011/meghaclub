@@ -24,7 +24,7 @@
   border: 1px solid var(--line);
   border-radius: var(--r2);
   background: #24202e;
-  color: #f4e9a2;
+  color: #e8618c;
   font: inherit;
   font-weight: 700;
   cursor: pointer;
@@ -32,16 +32,16 @@
 }
 
 .trackButton:hover {
-  border-color: #f3e58b;
-  background: #302a3b;
+  border-color: #e8618c;
+  background: #fde3ec;
   transform: translateY(-1px);
 }
 
 .trackButtonSelected {
-  border-color: #f3e58b;
-  background: #f3e58b;
-  color: #211a2b;
-  box-shadow: 0 3px 0 #9a8a4b;
+  border-color: #e8618c;
+  background: #e8618c;
+  color: #ffffff;
+  box-shadow: 0 3px 0 #b0436a;
 }
 
 .trackButton:focus-visible {

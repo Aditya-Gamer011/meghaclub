@@ -3,8 +3,8 @@ export type NavItem = { href: string; label: string };
 export const APP_NAV: NavItem[] = [
   { href: "/dash", label: "home" },
   { href: "/dash/projects", label: "projects" },
-  { href: "/shop", label: "shop" },
-  { href: "/dash/orders", label: "orders" },
+  { href: "/shop", label: "stipend" },
+  { href: "/dash/orders", label: "claims" },
   { href: "/dash/settings", label: "settings" },
 ];
 
@@ -12,9 +12,9 @@ export const ORGANIZER_NAV: NavItem[] = [
   { href: "/dash/ships", label: "submissions" },
   { href: "/dash/event", label: "event controls" },
   { href: "/dash/unified", label: "unified" },
-  { href: "/dash/items", label: "shop items" },
+  { href: "/dash/items", label: "stipend options" },
   { href: "/dash/fulfilment", label: "fulfilment" },
-  { href: "/dash/beans", label: "beans" },
+  { href: "/dash/beans", label: "balances" },
   { href: "/dash/makers", label: "makers" },
   { href: "/dash/reviewers", label: "reviewers" },
 ];

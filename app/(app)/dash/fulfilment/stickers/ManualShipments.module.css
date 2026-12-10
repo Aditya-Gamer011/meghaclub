@@ -75,7 +75,7 @@
 .tabOn {
   border-color: var(--lamp);
   color: var(--lamp);
-  background: rgba(247, 233, 168, 0.08);
+  background: rgba(232, 97, 140, 0.1);
 }
 
 .tabOn span {
@@ -428,7 +428,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 10px var(--s3);
-  background: rgba(247, 233, 168, 0.06);
+  background: rgba(232, 97, 140, 0.1);
   border-left: 2px solid var(--lamp);
   border-radius: 0 var(--radius-input) var(--radius-input) 0;
 }

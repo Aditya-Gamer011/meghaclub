@@ -93,13 +93,13 @@ export async function notifyCertificateReady(orderId: string): Promise<void> {
     return;
   }
 
-  const recipient = (row.order.fullName?.trim() || row.user.name || "3AM maker").replace(/[&<>]/g, "");
-  const certificateId = "3AM-" + row.order.id.slice(0, 8).toUpperCase();
+  const recipient = (row.order.fullName?.trim() || row.user.name || "Meghaclub maker").replace(/[&<>]/g, "");
+  const certificateId = "MEGHA-" + row.order.id.slice(0, 8).toUpperCase();
   const baseMessage =
-    "🏅 *Your 3AM Certificate is ready!*\n\n" +
+    "🏅 *Your Meghaclub Certificate is ready!*\n\n" +
     `Issued to: *${recipient}*\nCertificate ID: \`${certificateId}\`\n\n` +
     `<${verifyUrl}|Verify certificate authenticity>\n\n` +
-    "Your personalized certificate is attached as a PDF. The verification page checks it against the 3AM order record.";
+    "Your personalized certificate is attached as a PDF. The verification page checks it against the Meghaclub order record.";
 
   let fileDelivered = false;
   const token = process.env.SLACK_BOT_TOKEN?.trim();

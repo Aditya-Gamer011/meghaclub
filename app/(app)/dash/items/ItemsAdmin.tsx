@@ -138,7 +138,7 @@ export function ItemsAdmin({ items }: { items: Item[] }) {
           <div className={styles.wrap}>
             {items.map((item) => (
               <div key={item.id} className={[styles.row, item.hidden ? styles.dim : null].filter(Boolean).join(" ")}>
-                {item.imageUrl ? <img src={item.imageUrl} alt="" className={styles.thumb} /> : <span className={styles.blank} aria-hidden="true">🌙</span>}
+                {item.imageUrl ? <img src={item.imageUrl} alt="" className={styles.thumb} /> : <span className={styles.blank} aria-hidden="true">🍦</span>}
                 <span className={styles.name}>
                   {item.name}
                   <span className={styles.meta}>

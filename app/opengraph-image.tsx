@@ -3,15 +3,12 @@ import { join } from "node:path";
 
 import { ImageResponse } from "next/og";
 
-export const alt = "3am, a Hack Club YSWS";
+export const alt = "meghaclub, a Hack Club YSWS";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 export default async function OpengraphImage() {
-  const [wordmark, body] = await Promise.all([
-    readFile(join(process.cwd(), "app/fonts/augiepixel.ttf")),
-    readFile(join(process.cwd(), "app/fonts/ReadexPro-Bold.ttf")),
-  ]);
+  const body = await readFile(join(process.cwd(), "app/fonts/ReadexPro-Bold.ttf"));
 
   return new ImageResponse(
     <div
@@ -22,41 +19,40 @@ export default async function OpengraphImage() {
         flexDirection: "column",
         justifyContent: "center",
         padding: "80px",
-        background: "#101014",
+        background: "#e6f2fb",
         backgroundImage:
-          "radial-gradient(900px 520px at 78% -10%, rgba(111,99,135,0.45), transparent 62%)",
+          "radial-gradient(900px 520px at 80% -10%, rgba(255,198,109,0.55), transparent 60%), radial-gradient(700px 420px at 5% 0%, rgba(244,143,177,0.35), transparent 60%)",
       }}
     >
-      <div style={{ display: "flex", fontFamily: "Augie", fontSize: 210, color: "#f7e9a8" }}>
-        3am
+      <div style={{ display: "flex", fontFamily: "Readex", fontSize: 170, color: "#e8618c" }}>
+        meghaclub
       </div>
       <div
         style={{
           display: "flex",
           fontFamily: "Readex",
           fontSize: 44,
-          color: "#f4f0e8",
+          color: "#2b2d52",
           marginTop: 12,
         }}
       >
-        build something dark before the sun comes up
+        build, ship, earn your way to ice cream in Bangalore
       </div>
       <div
         style={{
           display: "flex",
           fontFamily: "Readex",
           fontSize: 28,
-          color: "#a89bbd",
+          color: "#4a4d73",
           marginTop: 28,
         }}
       >
-        a Hack Club YSWS
+        a Hack Club YSWS · 23 December 2026
       </div>
     </div>,
     {
       ...size,
       fonts: [
-        { name: "Augie", data: wordmark, style: "normal" },
         { name: "Readex", data: body, weight: 700, style: "normal" },
       ],
     },

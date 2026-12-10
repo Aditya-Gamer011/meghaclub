@@ -8,27 +8,33 @@ type Entry = { question: string; answer: ReactNode };
 
 const FAQ: Entry[] = [
   {
-    question: "what is 3am?",
+    question: "what is meghaclub?",
     answer:
-      "3AM is a Hack Club YSWS (You Ship We Ship) event. Build a dark-themed hardware or software project, track your build time with Hackatime, and ship your work to earn beans you can spend on rewards in the #3AM Shop.",
+      "Meghaclub is a Hack Club YSWS (You Ship We Ship) with a real-life ending. Build a project, track your time with Hackatime, and every approved hour earns $5 toward your travel to Bangalore. On 23 December we all meet up with Meghana and Mihi and get ice cream.",
   },
   {
     question: "who can participate?",
-    answer: "Anyone aged 13–18 inclusive can join, regardless of experience or where they live. Beginners are welcome; make something you care about and learn as you go.",
+    answer:
+      "Anyone aged 13–18 inclusive. Beginners are very welcome. You just need to be able to get to Bangalore on 23 December to use your stipend at the meetup.",
+  },
+  {
+    question: "how does the travel stipend work?",
+    answer:
+      "Every approved hour of building is worth $5. Your total shows up as your stipend balance, and you claim it as a travel grant to cover your train, bus, flight or cab to the meetup. 10 approved hours means $50 toward the trip.",
+  },
+  {
+    question: "who pays for the ice cream?",
+    answer: "Meghana and Mihi are covering the ice cream. Just show up hungry.",
   },
   {
     question: "what can I ship?",
     answer:
-      "Make something dark themed like Website, tool, a game or anything that suits your interest, and get some amazing prizes from the #3AM Shop",
+      "Anything you're proud of: a website, game, tool, app, hardware build or electronics project. Choose Hardware or Software when you submit. It should be original and actually work.",
   },
   {
-    question: "does it have to be hardware or software?",
+    question: "what if I can't make it on the 23rd?",
     answer:
-      "Either! Choose Hardware for a physical build or electronics project, or Software for a website, game, app, tool, or other digital project. Your project should have a dark-themed aesthetic.",
-  },
-  {
-    question: "do I have to build at exactly 3am?",
-    answer: "Nope! 3AM is a vibe, not a schedule. Build whenever works for you, and please take care of yourself.",
+      "The stipend is for getting to the meetup, so it's only paid out to people who attend. Your project still counts as shipped, and we'd love to see you at the next one.",
   },
   {
     question: "is double-dipping allowed?",
@@ -89,7 +95,7 @@ const FAQ: Entry[] = [
   {
     question: "what makes a good submission?",
     answer:
-      "Submit work you actually built, with a public repository, a README explaining what it does and how to run it, a working demo or downloadable build, and a still screenshot. Low-quality or AI-generated work may be removed and can lead to a ban from 3AM.",
+      "Submit work you actually built, with a public repository, a README explaining what it does and how to run it, a working demo or downloadable build, and a still screenshot. Low-quality or AI-generated work may be removed and can lead to a ban from meghaclub.",
   },
 ];
 

@@ -25,7 +25,7 @@ export default async function NewProjectPage() {
     <AppShell title="send in a project">
       {!open ? (
         <Banner tone="warn" title="submissions are closed">
-          The 3am YSWS is no longer accepting new projects right now.
+          The meghaclub YSWS is no longer accepting new projects right now.
         </Banner>
       ) : projects === null ? (
         <Banner tone="warn" title="hackatime is not connected">

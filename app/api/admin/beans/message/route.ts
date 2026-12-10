@@ -16,15 +16,15 @@ function invalid(message: string, status = 422) {
 }
 
 function shopUrl(): string {
-  const configured = process.env.APP_URL?.trim() || "https://3am.hackclub.com";
+  const configured = process.env.APP_URL?.trim() || "https://meghaclub.agm.quest";
   try {
     const base = new URL(configured);
     if (base.protocol !== "https:" && base.hostname !== "localhost" && base.hostname !== "127.0.0.1") {
-      return "https://3am.hackclub.com/dash/shop";
+      return "https://meghaclub.agm.quest/dash/shop";
     }
     return new URL("/dash/shop", base).toString();
   } catch {
-    return "https://3am.hackclub.com/dash/shop";
+    return "https://meghaclub.agm.quest/dash/shop";
   }
 }
 
@@ -57,10 +57,10 @@ export async function POST(request: Request) {
   if (body.mode !== "remind_all") return invalid("Choose a valid message action.");
 
   const reminder = [
-    "🌱 *A little 3AM bean reminder!*",
+    "🌱 *A little Meghaclub bean reminder!*",
     "",
-    "You have beans waiting to be spent. Head to the 3AM shop, browse the rewards, and put those beans to use:",
-    `<${shopUrl()}|Open the 3AM shop>`,
+    "You have beans waiting to be spent. Head to the Meghaclub shop, browse the rewards, and put those beans to use:",
+    `<${shopUrl()}|Open the Meghaclub shop>`,
     "",
     "No rush—just don't forget they're there. Happy shipping! ☕",
   ].join("\n");

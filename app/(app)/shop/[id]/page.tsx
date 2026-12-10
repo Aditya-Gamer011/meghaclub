@@ -39,7 +39,7 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
             <img src={item.imageUrl} alt="" className={styles.image} />
           ) : (
             <span className={styles.blank} aria-hidden="true">
-              🌙
+              🍦
             </span>
           )}
           {item.description ? <p className={styles.description}>{item.description}</p> : null}
@@ -51,11 +51,11 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
           <div className={styles.sums}>
             <div className={styles.line}>
               <span>{item.name}</span>
-              <span>{item.cost} beans</span>
+              <span>${item.cost}</span>
             </div>
             <div className={styles.line}>
               <span>your balance</span>
-              <span>{balance} beans</span>
+              <span>${balance}</span>
             </div>
             <div
               className={[styles.line, styles.after, affordable ? null : styles.negative]
@@ -63,7 +63,7 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
                 .join(" ")}
             >
               <span>balance after</span>
-              <span>{balance - item.cost} beans</span>
+              <span>${balance - item.cost}</span>
             </div>
           </div>
 
@@ -81,8 +81,8 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
             </>
           ) : (
             <>
-              <Banner tone="warn" title={`${short} beans short`}>
-                You need {short} more beans. Ship something else and come back.
+              <Banner tone="warn" title={`$${short} short`}>
+                You need ${short} more. Ship something else and come back.
               </Banner>
               <ButtonLink href="/dash/new" variant="quiet">
                 send in a project

@@ -105,7 +105,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
         createdBy: by,
       });
 
-      // Credit the matching 3AM account by Slack ID in the same transaction.
+      // Credit the matching Meghaclub account by Slack ID in the same transaction.
       // The zeroed reviewer balance prevents a retry from crediting beans twice.
       const [account] = await tx
         .select({ sub: users.sub })
@@ -144,7 +144,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
       ok: true,
       paid: outcome.owed,
       beansCredited: outcome.beansCredited,
-      ...(outcome.beansCredited ? {} : { warning: "Payout recorded, but no 3AM account matched this reviewer's Slack ID. Beans were not credited." }),
+      ...(outcome.beansCredited ? {} : { warning: "Payout recorded, but no Meghaclub account matched this reviewer's Slack ID. Beans were not credited." }),
     });
   }
 

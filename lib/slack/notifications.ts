@@ -104,13 +104,13 @@ export async function notifySlackMemberJoined(slackId: string): Promise<boolean>
   ].filter(Boolean).join("");
 
   const message =
-    "👋 *Welcome to 3AM!*\n\n" +
+    "👋 *Welcome to Meghaclub!*\n\n" +
     "Glad you’re here. The goal is simple: build something, ship it, and share your progress.\n\n" +
     "*Your quick start*\n" +
     "• Read the current program rules before starting.\n" +
     "• Pick a small, achievable project and keep your work moving.\n" +
     "• Track your work as required by the program, then submit when it’s ready.\n" +
-    "• If you’re stuck, ask the team in #3am-coorgs.\n" +
+    "• If you’re stuck, ask the team in #meghaclub.\n" +
     links +
     "\n\nNo pressure to make something huge on day one. Ship the first version. 🚀";
 
@@ -140,14 +140,14 @@ export async function notifyProjectDecision(project: Project): Promise<void> {
           project.approvedMinutes == null
             ? ""
             : `\nApproved time: *${(project.approvedMinutes / 60).toFixed(2)} hours*.`;
-        message = `🌟 *Your 3AM project was approved!*\nHey ${name} — *${title}* has been approved.${hours}${link}\n\nKeep shipping, Team #3AM.`;
+        message = `🌟 *Your Meghaclub project was approved!*\nHey ${name} — *${title}* has been approved.${hours}${link}\n\nKeep shipping, Team #meghaclub.`;
         break;
       }
       case "changes":
-        message = `🛠️ *Changes requested on your 3AM project*\nHey ${name} — we need a few changes to *${title}*.\n\n*Reviewer feedback*\n${escapeSlackText(project.noteToMaker?.trim() || "Please open your project dashboard for details.")}${link}\n\nYou’ve got this, Team #3AM.`;
+        message = `🛠️ *Changes requested on your Meghaclub project*\nHey ${name} — we need a few changes to *${title}*.\n\n*Reviewer feedback*\n${escapeSlackText(project.noteToMaker?.trim() || "Please open your project dashboard for details.")}${link}\n\nYou’ve got this, Team #meghaclub.`;
         break;
       case "rejected":
-        message = `📋 *Update on your 3AM project*\nHey ${name} — *${title}* wasn’t approved this time.\n\n*Reviewer feedback*\n${escapeSlackText(project.noteToMaker?.trim() || "Please open your project dashboard for details.")}${link}\n\nThanks for building with 3AM, Team #3AM.`;
+        message = `📋 *Update on your Meghaclub project*\nHey ${name} — *${title}* wasn’t approved this time.\n\n*Reviewer feedback*\n${escapeSlackText(project.noteToMaker?.trim() || "Please open your project dashboard for details.")}${link}\n\nThanks for building with Meghaclub, Team #meghaclub.`;
         break;
       default:
         return;
@@ -171,7 +171,7 @@ export async function notifyOrderFulfilled(input: {
   const tracking = input.tracking?.trim() ? `\n\n${trackingGuideLines(input.tracking, null, escapeSlackText).join("\n")}` : "";
   const url = appUrl("/dash/orders");
   const link = url ? `\n\n<${url}|View your orders>` : "";
-  const message = `📦 *Your 3AM order has been dispatched!*\nHey ${name} — *${item}* has been marked as posted.${tracking}${link}\n\nIf you have questions, DM the 3AM team in Hack Club Slack.`;
+  const message = `📦 *Your Meghaclub order has been dispatched!*\nHey ${name} — *${item}* has been marked as posted.${tracking}${link}\n\nIf you have questions, DM the Meghaclub team in Hack Club Slack.`;
 
   try {
     await sendSlackDm(input.slackId, message, dispatchBlocks(message, input.tracking, null));
@@ -203,7 +203,7 @@ function organizerSlackIds(): string[] {
 }
 
 export async function notifyNewProjectSubmission(projectId: string): Promise<void> {
-  // New-project alerts go to the full 3AM second-pass review team by DM.
+  // New-project alerts go to the full Meghaclub second-pass review team by DM.
   const recipients = [
     "U0A1984JZBM", // Hridhaan
     "U089A0UH848", // Aastha Khanal
@@ -240,14 +240,14 @@ export async function notifyNewProjectSubmission(projectId: string): Promise<voi
     // Mention the complete reviewer team in each individual DM.
     const reviewerPings = recipients.map((slackId) => `<@${slackId}>`).join(" ");
     const lines = [
-      `🆕 *New project submitted to 3AM* — ${reviewerPings}`,
+      `🆕 *New project submitted to Meghaclub* — ${reviewerPings}`,
       `*Project:* ${title}`,
       `*Maker:* ${maker} (${makerMention})`,
       `*Track:* ${row.project.track === "hardware" ? "Hardware" : "Software"}`,
       `*Hackatime:* ${escapeSlackText(hours)}`,
       `*Description:* ${description}`,
       [repo, demo].filter(Boolean).join(" · "),
-      projectUrl ? `<${projectUrl}|Open 3AM dashboard>` : "",
+      projectUrl ? `<${projectUrl}|Open Meghaclub dashboard>` : "",
     ].filter(Boolean);
     const blocks: Record<string, unknown>[] = [
       { type: "section", text: { type: "mrkdwn", text: lines.join("\n") } },
@@ -275,7 +275,7 @@ export async function notifyNewProjectSubmission(projectId: string): Promise<voi
       if (!channel) return;
       await slackApi("chat.postMessage", {
         channel,
-        text: `New 3AM project: ${row.project.title} — ${row.maker.name} — ${reviewerPings}`,
+        text: `New Meghaclub project: ${row.project.title} — ${row.maker.name} — ${reviewerPings}`,
         blocks,
         mrkdwn: true,
         unfurl_links: false,
@@ -324,13 +324,13 @@ export async function notifyAriSecondPass(projectId: string): Promise<void> {
     const makerName = escapeSlackText(row.maker.name || "Unknown maker");
     const projectUrl = appUrl("/dash/projects");
     const message = [
-      "🚨 *New project entered 3AM second pass*",
+      "🚨 *New project entered Meghaclub second pass*",
       "*Please check the ARI fraud queue — a new project is waiting.*",
       `*Project:* ${projectName}`,
       `*Maker:* ${makerName}`,
       `*Track:* ${row.project.track === "hardware" ? "Hardware" : "Software"}`,
       row.project.repoUrl ? `*Repository:* <${row.project.repoUrl}|Open repo>` : "",
-      projectUrl ? `<${projectUrl}|Open 3AM dashboard>` : "",
+      projectUrl ? `<${projectUrl}|Open Meghaclub dashboard>` : "",
     ].filter(Boolean).join("\n");
 
     const results = await Promise.all(
@@ -361,7 +361,7 @@ export async function notifyUnifiedProjectApproved(projectId: string): Promise<v
       ? `⚠️ *Held for missing maker details:* ${escapeSlackText(missing.join(", "))}`
       : "✅ Maker details look complete; ready for the Unified workflow.";
     const message = [
-      "🆕 *New approved project in 3AM Unified*",
+      "🆕 *New approved project in Meghaclub Unified*",
       `*Project:* ${escapeSlackText(row.project.title)}`,
       `*Maker:* ${escapeSlackText(row.maker.name || "Unknown maker")}`,
       status,
@@ -428,7 +428,7 @@ export async function notifyOrderDigest(
   });
 
   const message = [
-    `📬 <@${slackId}> *3AM order digest* — ${createdCount} new, ${shippedCount} shipped`,
+    `📬 <@${slackId}> *Meghaclub order digest* — ${createdCount} new, ${shippedCount} shipped`,
     ...details,
     orderLink,
   ]
@@ -459,12 +459,12 @@ export async function sendMissingDetailsReminder(projectId: string): Promise<boo
   const missingText = missing.join(", ");
   const sent = await slackApi("chat.postMessage", {
     channel,
-    text: `⚠️ Missing details for *${escapeSlackText(row.project.title)}*. Please complete: ${escapeSlackText(missingText)}. ${settingsUrl ?? "https://3am.hackclub.com/dash/settings"}`,
+    text: `⚠️ Missing details for *${escapeSlackText(row.project.title)}*. Please complete: ${escapeSlackText(missingText)}. ${settingsUrl ?? "https://meghaclub.agm.quest/dash/settings"}`,
     mrkdwn: true,
     unfurl_links: false,
     unfurl_media: false,
     blocks: [
-      { type: "section", text: { type: "mrkdwn", text: `Hey ${escapeSlackText(row.maker.name || "there")}! 👋\n\nWe are unable to send your project *${escapeSlackText(row.project.title)}* to HQ because some required details are missing.\n\n*Still needed:* ${escapeSlackText(missingText)}\n\nPlease fill these in ASAP in your <${settingsUrl ?? "https://3am.hackclub.com/dash/settings"}|3AM settings>.` } },
+      { type: "section", text: { type: "mrkdwn", text: `Hey ${escapeSlackText(row.maker.name || "there")}! 👋\n\nWe are unable to send your project *${escapeSlackText(row.project.title)}* to HQ because some required details are missing.\n\n*Still needed:* ${escapeSlackText(missingText)}\n\nPlease fill these in ASAP in your <${settingsUrl ?? "https://meghaclub.agm.quest/dash/settings"}|Meghaclub settings>.` } },
       { type: "actions", elements: [{ type: "button", action_id: "missing_details_done", text: { type: "plain_text", text: "Done — I've submitted my details" }, style: "primary", value: row.project.id }] },
     ],
     metadata: { event_type: "missing_details_reminder", event_payload: { projectId: row.project.id } },

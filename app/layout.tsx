@@ -7,26 +7,27 @@ import type { ReactNode } from "react";
 import { augie, readex } from "./fonts";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://3am.hackclub.com"),
+  metadataBase: new URL("https://meghaclub.agm.quest"),
+  robots: { index: false, follow: false },
   title: {
-    default: "3am",
-    template: "%s · 3am",
+    default: "meghaclub",
+    template: "%s · meghaclub",
   },
-  description: "Build something dark before the sun comes up. A Hack Club YSWS.",
+  description: "Build, ship, and earn $5/hr toward your trip to ice cream with Meghana and Mihi in Bangalore on 23 December. A Hack Club YSWS.",
   icons: {
-    icon: "https://assets.hackclub.com/icon-rounded.svg",
+    icon: "/assets/cone.svg",
   },
   openGraph: {
-    title: "3am",
-    description: "Build something dark before the sun comes up. A Hack Club YSWS.",
-    siteName: "3am",
+    title: "meghaclub",
+    description: "Build, ship, and earn $5/hr toward your trip to ice cream with Meghana and Mihi in Bangalore on 23 December. A Hack Club YSWS.",
+    siteName: "meghaclub",
     type: "website",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#101014",
-  colorScheme: "dark",
+  themeColor: "#e6f2fb",
+  colorScheme: "light",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

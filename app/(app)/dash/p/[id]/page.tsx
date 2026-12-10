@@ -163,7 +163,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
                     <span className="tabular">{hours}h</span>
                   </div>
                   <div className={styles.fact}>
-                    <span>beans</span>
+                    <span>stipend ($)</span>
                     <span className="tabular">{beansForMinutes(project.approvedMinutes)}</span>
                   </div>
                 </>

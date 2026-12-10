@@ -1,6 +1,6 @@
 const LINKS = [
   { href: "https://hackclub.com", label: "Hack Club" },
-  { href: "https://hackclub.slack.com/app_redirect?channel=3am", label: "#3am" },
+  { href: "https://hackclub.slack.com/app_redirect?channel=meghaclub", label: "#meghaclub" },
   {
     href: "https://hackclub.com/privacy-and-terms#hack-club-standard-terms-and-conditions",
     label: "terms",

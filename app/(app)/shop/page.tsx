@@ -15,7 +15,7 @@ import { BEANS_PER_HOUR } from "@/lib/rewards";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = { title: "shop" };
+export const metadata: Metadata = { title: "travel stipend" };
 export const dynamic = "force-dynamic";
 
 export default async function ShopPage() {
@@ -32,26 +32,26 @@ export default async function ShopPage() {
   ]);
 
   const beans = (
-    <Image src="/assets/beans.png" alt="" width={20} height={20} className="pixel" unoptimized />
+    <Image src="/assets/coin.svg" alt="" width={20} height={20} className="pixel" unoptimized />
   );
 
   return (
     <AppShell
-      title="shop"
+      title="travel stipend"
       action={
         <span className={styles.balance}>
           {beans}
-          {balance} beans
+          ${balance} earned
         </span>
       }
     >
-      <Banner tone="info" title={`every approved hour is ${BEANS_PER_HOUR} beans`}>
-        Grants are cool!
+      <Banner tone="info" title={`every approved hour is $${BEANS_PER_HOUR} toward your trip`}>
+        Claim your stipend as a travel grant for getting to Bangalore on 23 December.
       </Banner>
 
       {rows.length === 0 ? (
-        <EmptyState title="nothing in the shop yet">
-          Someone has to put things in it first. Check back soon.
+        <EmptyState title="no stipend options yet">
+          The organizers will open travel stipend claims soon. Keep shipping!
         </EmptyState>
       ) : (
         <div className={styles.grid}>
@@ -72,7 +72,7 @@ export default async function ShopPage() {
                   <img src={item.imageUrl} alt="" className={styles.thumb} />
                 ) : (
                   <span className={styles.blank} aria-hidden="true">
-                    🌙
+                    🍦
                   </span>
                 )}
                 <span className={styles.name}>{item.name}</span>
@@ -98,7 +98,7 @@ export default async function ShopPage() {
                   </ButtonLink>
                 ) : (
                   <ButtonLink href="/dash" variant="quiet" aria-disabled="true">
-                    {short} beans short
+                    ${short} short
                   </ButtonLink>
                 )}
               </div>

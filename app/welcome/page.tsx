@@ -6,7 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 import styles from "./page.module.css";
 
-const FRAMES = [1, 2, 3, 4, 5, 6, 7].map((n) => `/assets/splash${n}.png`);
+const FRAMES = ["/assets/cloud.svg", "/assets/cone.svg"];
 const FRAME_MS = 900;
 const HOLD_MS = 1400;
 const FADE_MS = 1000;
@@ -69,7 +69,7 @@ export default function WelcomePage() {
           />
         ))}
         <p className={[styles.label, showLabel ? styles.on : null].filter(Boolean).join(" ")}>
-          a Hack Club YSWS
+          meghaclub · a Hack Club YSWS
         </p>
       </div>
       <button type="button" className={styles.skip} onClick={finish}>

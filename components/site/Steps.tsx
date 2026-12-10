@@ -15,11 +15,11 @@ const STEPS: Step[] = [
       <>
         Join{" "}
         <a
-          href="https://hackclub.slack.com/app_redirect?channel=3am"
+          href="https://hackclub.slack.com/app_redirect?channel=meghaclub"
           target="_blank"
           rel="noreferrer"
         >
-          #3am
+          #meghaclub
         </a>{" "}
         in Slack.
       </>
@@ -27,8 +27,8 @@ const STEPS: Step[] = [
     note: "come say hi, lurk silently, or accidentally make friends. your choice!",
   },
   {
-    title: "build something dark-themed",
-    body: "Make a dark-themed hardware or software project: a website, game, tool, app, physical build, or electronics project.",
+    title: "build something",
+    body: "Make a hardware or software project you care about: a website, game, tool, app, physical build, or electronics project.",
     note: "pick Hardware or Software when you submit. originality required.",
   },
   {
@@ -42,9 +42,14 @@ const STEPS: Step[] = [
     note: "include a public repo, a working demo or downloadable build, a still screenshot, and the correct Hackatime share link.",
   },
   {
-    title: "get your prize",
-    body: "Spend your beans on rewards in the #3AM Shop.",
+    title: "earn your ticket",
+    body: "Every approved hour adds $5 to your travel stipend. Claim it to get to Bangalore.",
     note: "ship real work, don't double-dip, and keep the vibes fun.",
+  },
+  {
+    title: "ice cream in Bangalore",
+    body: "Meet Meghana and Mihi on 23 December. The ice cream is on them.",
+    note: "bring your project, your friends, and an appetite.",
   },
 ];
 

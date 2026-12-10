@@ -1,7 +1,7 @@
 .empty {
   padding: var(--s7) var(--s5);
   text-align: center;
-  background: rgba(19, 17, 26, 0.5);
+  background: rgba(255, 253, 248, 0.88);
   border: 2px dashed var(--edge);
   border-radius: var(--wobble);
 }

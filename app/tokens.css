@@ -1,31 +1,31 @@
 :root {
-  --night: #101014;
-  --surface: #13111a;
-  --raised: #1b1826;
-  --rule: #29272b;
-  --edge: #393642;
-  --glow: #6f6387;
+  --night: #e6f2fb;
+  --surface: #fffaf2;
+  --raised: #ffffff;
+  --rule: #cfe0ee;
+  --edge: #a9c3da;
+  --glow: #b8d8f0;
 
-  --cream: #f4f0e8;
-  --soft: #c8c3cc;
-  --lilac: #a89bbd;
-  --muted: #8d8299;
+  --cream: #2b2d52;
+  --soft: #4a4d73;
+  --lilac: #6a6f9a;
+  --muted: #7a7f9e;
 
-  --lamp: #f7e9a8;
-  --orchid: #d6b8dc;
-  --blush: #d7a9c5;
-  --chalk: #c8bfd0;
-  --lamp-bright: #fff3bd;
-  --on-lamp: #14121a;
+  --lamp: #e8618c;
+  --orchid: #5d9b4a;
+  --blush: #f0a93a;
+  --chalk: #c98b55;
+  --lamp-bright: #f27aa0;
+  --on-lamp: #ffffff;
 
-  --ok: #a8d8a8;
-  --warn: #e8b98a;
-  --bad: #e39aa0;
-  --info: #9ab6e0;
+  --ok: #3f8f4e;
+  --warn: #c47a1d;
+  --bad: #c8434f;
+  --info: #3f78c0;
 
   --display: var(--font-readex), ui-sans-serif, system-ui, sans-serif;
   --body: var(--font-readex), ui-sans-serif, system-ui, sans-serif;
-  --wordmark: var(--font-wordmark), "Comic Sans MS", cursive;
+  --wordmark: var(--font-readex), ui-rounded, system-ui, sans-serif;
   --data: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --t-hero: clamp(52px, 8vw, 92px);
@@ -56,9 +56,13 @@
   --radius-pill: 999px;
 
   --drop: 5px 5px 0 var(--chalk);
-  --drop-quiet: 4px 4px 0 var(--rule);
+  --drop-quiet: 4px 4px 0 var(--edge);
   --tilt: -1.5deg;
 
   --measure: 65ch;
+  --strawberry: #f48fb1;
+  --pistachio: #b9dfa0;
+  --mango: #ffc66d;
+  --cone: #c98b55;
   --page: 680px;
 }

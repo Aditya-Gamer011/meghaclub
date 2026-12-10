@@ -40,23 +40,23 @@ export default async function OrdersPage() {
       action={
         <span className={styles.balance}>
           <Image
-            src="/assets/beans.png"
+            src="/assets/coin.svg"
             alt=""
             width={20}
             height={20}
             className="pixel"
             unoptimized
           />
-          {balance} beans
+          ${balance} stipend
         </span>
       }
     >
       {mine.length === 0 ? (
         <EmptyState
           title="nothing claimed yet"
-          action={<ButtonLink href="/shop">go to the shop</ButtonLink>}
+          action={<ButtonLink href="/shop">claim your stipend</ButtonLink>}
         >
-          Approved hours turn into beans, and beans turn into real things.
+          Every approved hour adds $5 to your travel stipend for Bangalore.
         </EmptyState>
       ) : (
         <Panel>

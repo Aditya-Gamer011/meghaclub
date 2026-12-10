@@ -38,7 +38,7 @@
 }
 
 .ghost:hover {
-  background: #29243d;
+  background: #fde3ec;
   border-style: solid;
   box-shadow: none;
   transform: rotate(-1deg) translateY(-3px);
@@ -70,7 +70,7 @@
 }
 
 .danger:hover {
-  background: rgba(227, 154, 160, 0.12);
+  background: rgba(200, 67, 79, 0.12);
   box-shadow: none;
   transform: none;
 }

@@ -37,7 +37,7 @@ export async function notifyOrderEventInstant(input: InstantOrderEvent): Promise
     }
   }
 
-  const title = input.event === "created" ? "🛒 *New 3AM shop order*" : "📦 *3AM order shipped*";
+  const title = input.event === "created" ? "🛒 *New Meghaclub shop order*" : "📦 *Meghaclub order shipped*";
   const tracking = input.event === "shipped" && input.tracking?.trim()
     ? `\n*Tracking:* ${escapeSlackText(input.tracking.trim())}`
     : "";

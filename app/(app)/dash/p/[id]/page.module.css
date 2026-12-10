@@ -8,7 +8,7 @@
 .thumb {
   height: 180px;
   border-radius: var(--wobble-sm);
-  background: linear-gradient(135deg, #241f30, var(--raised));
+  background: linear-gradient(135deg, #fde3ec, var(--raised));
   display: grid;
   place-items: center;
   font-family: var(--data);

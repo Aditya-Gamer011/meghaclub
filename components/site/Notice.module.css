@@ -5,7 +5,7 @@
   background-color: var(--night);
   background-image: radial-gradient(
     900px 520px at 72% -10%,
-    rgba(111, 99, 135, 0.28),
+    rgba(120, 175, 225, 0.3),
     transparent 62%
   );
 }
@@ -26,7 +26,7 @@
   width: 100%;
   padding: var(--s6);
   text-align: center;
-  background: rgba(19, 17, 26, 0.72);
+  background: rgba(255, 253, 248, 0.88);
   border: 2px solid var(--edge);
   border-radius: var(--wobble);
 }

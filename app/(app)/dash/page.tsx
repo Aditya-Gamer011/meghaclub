@@ -31,7 +31,7 @@ import { readApproved } from "@/lib/ysws/submissions";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = { title: "tonight" };
+export const metadata: Metadata = { title: "home" };
 export const dynamic = "force-dynamic";
 
 const WHEN = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short" });
@@ -98,13 +98,13 @@ export default async function DashboardPage() {
     const pendingOrders = Number(pendingOrderRows[0]?.total ?? 0);
     const unifiedWaiting = approvedRows.filter((row) => row.state !== "sent");
     const invoiceTotal = invoices.reduce((sum, row) => sum + Number(row.invoice.amount), 0);
-    const owl = <Image src="/assets/owl.png" alt="" width={48} height={48} className="pixel" unoptimized />;
+    const owl = <Image src="/assets/cone.svg" alt="" width={48} height={48} className="pixel" unoptimized />;
 
     return (
       <AppShell title="overview" action={<ButtonLink href="/dash/ships">review submissions</ButtonLink>}>
         <div className={styles.welcome}>
           <div>
-            <p className={styles.eyebrow}>3AM · ORGANIZER DESK</p>
+            <p className={styles.eyebrow}>Meghaclub · ORGANIZER DESK</p>
             <h2>Everything, at a glance.</h2>
             <p className={styles.muted}>The important numbers, queues, and recent activity in one place.</p>
           </div>
@@ -112,7 +112,7 @@ export default async function DashboardPage() {
         </div>
 
         <div className={styles.cards}>
-          <StatCard accent label="beans in circulation" value={circulation.toLocaleString("en-US")} sub="total maker balances" />
+          <StatCard accent label="stipends outstanding ($)" value={circulation.toLocaleString("en-US")} sub="total maker balances" />
           <StatCard label="projects received" value={counts.received} sub="waiting for review" />
           <StatCard label="approved projects" value={counts.approved} sub="all-time approvals" />
           <StatCard label="not sent to Unified" value={unifiedWaiting.length} sub="approved · needs a push or retry" />
@@ -220,12 +220,12 @@ export default async function DashboardPage() {
     .orderBy(desc(projects.createdAt));
 
   const owl = (
-    <Image src="/assets/owl.png" alt="" width={64} height={64} className="pixel" unoptimized />
+    <Image src="/assets/cone.svg" alt="" width={64} height={64} className="pixel" unoptimized />
   );
 
   if (mine.length === 0) {
     return (
-      <AppShell title="tonight">
+      <AppShell title="home">
         {!user.hackatimeToken ? (
           <Banner tone="warn" title="connect hackatime first">
             It is how we know how long you spent. Without it you cannot pick your projects when you
@@ -243,7 +243,7 @@ export default async function DashboardPage() {
             )
           }
         >
-          Build something dark, track it in Hackatime, then send it in. The owl will wait.
+          Build something, track it in Hackatime, then send it in. Every approved hour is $5 toward Bangalore.
         </EmptyState>
       </AppShell>
     );
@@ -261,7 +261,7 @@ export default async function DashboardPage() {
   const waiting = mine.filter(isOpen);
 
   return (
-    <AppShell title="tonight" action={<ButtonLink href="/dash/new">send in a project</ButtonLink>}>
+    <AppShell title="home" action={<ButtonLink href="/dash/new">send in a project</ButtonLink>}>
       <div className={styles.cards}>
         <StatCard
           accent
@@ -269,7 +269,7 @@ export default async function DashboardPage() {
           value={hoursLabel(approvedMinutes)}
           sub={approved.length === 1 ? "across 1 project" : `across ${approved.length} projects`}
         />
-        <StatCard label="beans" value={beans} sub="5 per approved hour" />
+        <StatCard label="stipend" value={`$${beans}`} sub="$5 per approved hour" />
         <StatCard
           label="waiting on us"
           value={waiting.length}

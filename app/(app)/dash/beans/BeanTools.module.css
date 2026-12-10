@@ -148,7 +148,7 @@
   border: 1px solid var(--lamp);
   border-radius: var(--wobble-sm);
   background: var(--lamp);
-  color: #211a2b;
+  color: #ffffff;
   font: inherit;
   font-weight: 700;
   cursor: pointer;
