@@ -22,9 +22,14 @@
 }
 
 .side a.on {
-  background: var(--raised);
-  border-color: var(--edge);
-  color: var(--lamp);
+  background: var(--lamp);
+  border-color: var(--lamp);
+  color: var(--on-lamp);
+  box-shadow: 3px 3px 0 var(--cone);
+}
+
+.side a.on .mark {
+  color: var(--on-lamp);
 }
 
 .bar {

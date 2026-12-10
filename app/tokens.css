@@ -1,21 +1,21 @@
 :root {
-  --night: #e6f2fb;
+  --night: #cde5f7;
   --surface: #fffaf2;
   --raised: #ffffff;
-  --rule: #cfe0ee;
-  --edge: #a9c3da;
-  --glow: #b8d8f0;
+  --rule: #a7c8e6;
+  --edge: #5f93c6;
+  --glow: #86bbe8;
 
-  --cream: #2b2d52;
-  --soft: #4a4d73;
-  --lilac: #6a6f9a;
-  --muted: #7a7f9e;
+  --cream: #1f2147;
+  --soft: #363968;
+  --lilac: #4a57a6;
+  --muted: #5c638c;
 
-  --lamp: #e8618c;
-  --orchid: #5d9b4a;
-  --blush: #f0a93a;
+  --lamp: #d63370;
+  --orchid: #3f8a2f;
+  --blush: #e08a12;
   --chalk: #c98b55;
-  --lamp-bright: #f27aa0;
+  --lamp-bright: #e5508a;
   --on-lamp: #ffffff;
 
   --ok: #3f8f4e;
@@ -60,9 +60,9 @@
   --tilt: -1.5deg;
 
   --measure: 65ch;
-  --strawberry: #f48fb1;
-  --pistachio: #b9dfa0;
-  --mango: #ffc66d;
+  --strawberry: #f06b9a;
+  --pistachio: #8fcf6f;
+  --mango: #ffb43d;
   --cone: #c98b55;
   --page: 680px;
 }

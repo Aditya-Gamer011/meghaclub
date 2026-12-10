@@ -6,6 +6,7 @@
   background: var(--surface);
   border: 2px solid var(--edge);
   border-radius: var(--wobble);
+  box-shadow: 5px 5px 0 var(--glow);
 }
 
 .label {
